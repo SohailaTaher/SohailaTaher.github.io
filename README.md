@@ -1,6 +1,6 @@
 # sohailataher.github.io
 
-Personal portfolio of **Sohaila (Su) Taher Shaker**, final-year Computer Science student specialising in cybersecurity (British University in Egypt × London South Bank University).
+Personal portfolio of **Sohaila Taher Shaker**, final-year Computer Science student specialising in cybersecurity (British University in Egypt × London South Bank University).
 
 **Live:** https://sohailataher.github.io
 
