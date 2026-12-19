@@ -1,0 +1,620 @@
+[
+  {
+    "order": 1,
+    "title": "HISN حصن",
+    "short_name": "HISN",
+    "kicker": "FEATURED · LIVE PRODUCT · SOLO BUILD",
+    "summary": "External attack surface management for small businesses in the Middle East and North Africa. It shows a company what attackers can see, before they find it.",
+    "meta": {
+      "Role": "Founder & sole engineer",
+      "Timeline": "Summer 2026",
+      "Type": "Full-stack SaaS",
+      "Status": "Live on Vercel"
+    },
+    "accent_colour": "#5EEAD4",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Celery",
+      "Redis",
+      "JWT auth",
+      "Multi-tenancy",
+      "Nuclei",
+      "WeasyPrint",
+      "React",
+      "Vite",
+      "Tailwind",
+      "Docker"
+    ],
+    "links": [
+      {
+        "label": "Live demo",
+        "url": "https://hisn-lime.vercel.app"
+      },
+      {
+        "label": "Source code",
+        "url": "https://github.com/SohailaTaher/hisn"
+      }
+    ],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "The problem",
+        "content": [
+          "**Small businesses are online, exposed and blind to it.**",
+          "Attack-surface tools are priced and built for large, English-first security teams.",
+          "An owner can’t act on raw scanner output. They need a score, a grade and a short fix list.",
+          "Regional rules like KSA NCA ECC, UAE NESA and Egypt’s PDPL keep raising the bar."
+        ]
+      },
+      {
+        "heading": "What I built",
+        "content": [
+          "Image caption: Every scan breaks down into module scores and the issues behind them.",
+          "Image caption: Start a scan from a single domain. The heavy work runs async on Celery workers.",
+          "Image caption: A branded PDF report, generated with WeasyPrint, that an owner can forward.",
+          "Image caption: The same engine runs from the terminal: a four-phase audit with fixes."
+        ]
+      },
+      {
+        "heading": "How a scan works",
+        "content": [
+          "1. **Recon** — WHOIS and DNS discovery, rebuilt on DNS-over-HTTPS and RDAP.",
+          "2. **Email security** — SPF, DMARC and DKIM checks, the most common gap for small firms.",
+          "3. **Ports & TLS** — What’s exposed, and whether the certificates and ciphers hold up.",
+          "4. **Vulnerabilities** — Known issues matched with Nuclei templates.",
+          "5. **Score & report** — A 0–100 score, an A–F grade and a prioritised fix list as a PDF."
+        ]
+      },
+      {
+        "heading": "The plot twist",
+        "content": [
+          "ISPs in Egypt and Saudi Arabia filtered outbound DNS on port 53 and classic WHOIS, so the recon module went blind. I rebuilt it on DNS-over-HTTPS and RDAP, which ride ordinary HTTPS and get through."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**5** — Python scanner modules",
+          "**56.5s** — Full four-phase CLI audit of a test target",
+          "**A–F** — Letter grade on every scan, backed by a 0–100 score",
+          "**3** — Regional compliance frameworks it maps to"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-dashboard.png",
+      "images/02-scan-detail.png",
+      "images/03-new-scan-form.png",
+      "images/04-pdf-report.png",
+      "images/05-signup.png",
+      "images/06-cli-recon.png",
+      "images/07-cli-full-scan.png"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "BreachPath",
+    "short_name": "BreachPath",
+    "kicker": "GRADUATION PROJECT · IN PROGRESS",
+    "summary": "Graph-based attack-path analysis and context-aware remediation for external attack surfaces, focused on the weaknesses Egyptian organisations face most.",
+    "meta": {
+      "Supervisor": "Dr. Gerard McKee",
+      "Timeline": "2026–27 · two semesters",
+      "Focus": "Egyptian organisations",
+      "Status": "Proposal accepted, Oct 2026"
+    },
+    "accent_colour": "#A5B4FC",
+    "stack": [
+      "Python",
+      "Graph modelling",
+      "Attack-path analysis",
+      "Risk prioritisation",
+      "Lab-only validation"
+    ],
+    "links": [],
+    "no_link_note": "Code stays private until the project is assessed.",
+    "sections": [
+      {
+        "heading": "The problem",
+        "content": [
+          "**Scanners hand you a list. Attackers only need one path.**",
+          "Flat finding lists hide which weaknesses chain together into a real breach.",
+          "Severity scores ignore what an asset means to the business.",
+          "Small teams need the few fixes that break the most paths, not a 200-line backlog."
+        ]
+      },
+      {
+        "heading": "The approach",
+        "content": [
+          "1. **Discover** — Map the external surface: domains, services and exposed weaknesses.",
+          "2. **Model** — Turn assets and weaknesses into a graph of who can reach what.",
+          "3. **Find paths** — Search the graph for routes from the internet to critical assets.",
+          "4. **Rank fixes** — Prioritise remediation by context: which fix cuts the most paths."
+        ]
+      },
+      {
+        "heading": "Scope",
+        "content": [
+          "**30** — Credits across two semesters",
+          "**Graph** — Core model, not a flat list",
+          "**Lab-only** — Exploit validation stage",
+          "**Egypt** — Most common local weaknesses"
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
+    "order": 3,
+    "title": "Breaking OWASP Juice Shop. 45 / 45.",
+    "short_name": "Breaking Juice Shop",
+    "kicker": "ETHICAL HACKING · PENETRATION TEST",
+    "summary": "A full web-application penetration test, run like a real engagement: rules of engagement, discovery, exploitation and a professional report.",
+    "meta": {
+      "Role": "Solo tester",
+      "Timeline": "Mar – Apr 2026",
+      "Method": "NIST SP 800-115 · OWASP Testing Guide",
+      "Lab": "Kali Linux · Burp Suite · VirtualBox"
+    },
+    "accent_colour": "#FDBA74",
+    "stack": [
+      "Kali Linux",
+      "Burp Suite",
+      "Burp Intruder",
+      "JWT tooling",
+      "SQL injection",
+      "OWASP Top 10 (2021)",
+      "CVSS"
+    ],
+    "links": [],
+    "no_link_note": "The full report is available on request.",
+    "sections": [
+      {
+        "heading": "Critical findings",
+        "content": [
+          "[CRITICAL] **SQL injection → admin** — Bypassed the login form and authenticated as the administrator.",
+          "[CRITICAL] **JWT algorithm confusion** — Forged unsigned tokens that the server still trusted.",
+          "[CRITICAL] **Mass assignment** — Any registered user could make themselves an admin.",
+          "[CRITICAL] **Weak JWT secret** — The signing secret fell to brute force in seconds."
+        ]
+      },
+      {
+        "heading": "In the lab",
+        "content": [
+          "Image caption: Burp Intruder against /rest/user/login: one request in 175 returns 200.",
+          "**Every break is proven, not claimed.**",
+          "Each finding in the report carries its evidence, a CVSS-based severity, and a fix. Failed attempts are logged too, so the report also shows what the app got right."
+        ]
+      },
+      {
+        "heading": "Method",
+        "content": [
+          "1. **Planning** — Goals agreed and rules of engagement signed before any testing.",
+          "2. **Discovery** — Scanning and enumeration to map the attack surface.",
+          "3. **Attack** — Confirm each weakness by exploiting it, then pivot on new access.",
+          "4. **Reporting** — Findings, failed attempts, strengths and weaknesses, rated by severity."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**45/45** — Mandatory challenges solved",
+          "**1★–6★** — Full difficulty range",
+          "**Top 10** — Every major OWASP 2021 category hit",
+          "**4** — Critical findings headlined"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-scoreboard.png",
+      "images/02-burp-intruder.png"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "A hospital network where reception can’t reach surgery.",
+    "short_name": "Secure Hospital LAN",
+    "kicker": "LAN/WAN · NETWORK DESIGN",
+    "summary": "Three buildings, nine floors and a server room, segmented into VLANs and locked down with access control lists in Cisco Packet Tracer.",
+    "meta": {
+      "Role": "Solo designer",
+      "Tool": "Cisco Packet Tracer 9",
+      "Architecture": "Core · distribution · access",
+      "Year": "2026"
+    },
+    "accent_colour": "#7DD3FC",
+    "stack": [
+      "Cisco Packet Tracer",
+      "VLANs",
+      "Inter-VLAN routing",
+      "Extended ACLs",
+      "DHCP",
+      "DNS",
+      "FTP",
+      "Email",
+      "Wireless APs"
+    ],
+    "links": [],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "The problem",
+        "content": [
+          "**In a flat network, every device can talk to every other one.**",
+          "In a hospital that means extra broadcast noise and a much bigger blast radius.",
+          "Patient records and medical devices sit on the same wire as the front desk.",
+          "The fix: split departments logically, then allow only the traffic each one needs."
+        ]
+      },
+      {
+        "heading": "The layout",
+        "content": [
+          "**Building A** — Floor 1 Reception, Floor 2 Clinic + Finance, Floor 3 IT + Wireless",
+          "**Building B** — Floor 1 Emergency, Floor 2 Wards, Floor 3 ICU",
+          "**Building C** — Floor 1 Surgery, Floor 2 Radiology, Floor 3 Server room"
+        ]
+      },
+      {
+        "heading": "Proof it works",
+        "content": [
+          "Image caption: Extended ACLs on the core switch block reception and VLAN 10 from the servers.",
+          "Image caption: The FTP server turns away unknown accounts and admits the named admin."
+        ]
+      },
+      {
+        "heading": "How it’s built",
+        "content": [
+          "1. **Core** — One core switch ties the campus together and enforces policy.",
+          "2. **Distribution** — A switch per building aggregates its floors.",
+          "3. **Access** — A switch per floor, with each department on its own VLAN.",
+          "4. **Policy** — Inter-VLAN routing, DHCP addressing and ACLs decide who talks to whom."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**3** — Buildings",
+          "**9** — Department floors",
+          "**10–60** — VLAN range",
+          "**5** — Servers: DHCP, DNS, web, FTP, email"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-topology.png",
+      "images/02-core-switch-acls.png",
+      "images/03-ftp-login-test.png"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Teaching routers to learn.",
+    "short_name": "Teaching routers to learn",
+    "kicker": "WIRELESS NETWORKS · AI × NETWORKING",
+    "summary": "A head-to-head of two deep-reinforcement-learning routing algorithms for mobile ad hoc networks, simulated in Python from 10 to 30 moving nodes.",
+    "meta": {
+      "Role": "Solo researcher",
+      "Tools": "Python · NetworkX",
+      "Papers": "Bai et al. 2024 · Kaviani et al. 2021",
+      "Year": "2026"
+    },
+    "accent_colour": "#FCD34D",
+    "stack": [
+      "Python",
+      "NetworkX",
+      "Matplotlib",
+      "Deep Q-learning",
+      "Multi-agent RL",
+      "AODV / OSPF baselines"
+    ],
+    "links": [
+      {
+        "label": "Simulation code",
+        "url": "https://github.com/SohailaTaher/manet-drl-routing"
+      }
+    ],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "The problem",
+        "content": [
+          "**No routers, no map, and the nodes won’t stop moving.**",
+          "Classic protocols like AODV and OSPF weren’t built for constantly changing topology.",
+          "The result is long delays, dropped packets and drained batteries.",
+          "Deep RL lets each node learn its routing choices from experience instead."
+        ]
+      },
+      {
+        "heading": "The contenders",
+        "content": [
+          "[SINGLE-AGENT] **PER-D3QN** — Each node trains its own Dueling Double DQN with prioritised replay. Its reward balances delay, remaining energy and signal quality.",
+          "[MULTI-AGENT] **DeepCQ+** — Nodes share one set of parameters. Trained on 12 nodes, it generalises to networks of 5 to 50 without retraining."
+        ]
+      },
+      {
+        "heading": "Results",
+        "content": [
+          "**Depth versus scale.**",
+          "PER-D3QN pushes delay down as the network grows, but its delivery ratio falls away. DeepCQ+ keeps delivering at every size. The right pick depends on how big the deployment is."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**~66%** — DeepCQ+ delivery ratio at 30 nodes",
+          "**~29%** — PER-D3QN delivery ratio at 30 nodes",
+          "**8.4** — PER-D3QN delay at 30 nodes, the lowest",
+          "**4** — Metrics: delivery, delay, throughput, overhead"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-simulation-results.png"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "LeaveFlow: HR requests, locked down.",
+    "short_name": "LeaveFlow",
+    "kicker": "CLOUD SECURITY · TEAM OF 3",
+    "summary": "A leave-request platform on AWS, split into three microservices. I owned the one that handles identity, medical certificates and secrets.",
+    "meta": {
+      "My service": "Leave Request & Policy",
+      "Team": "3 engineers, 1 service each",
+      "Deploy": "Floci AWS emulator · Vercel",
+      "Module": "Cloud Computing & Security"
+    },
+    "accent_colour": "#86EFAC",
+    "stack": [
+      "Node.js",
+      "Express",
+      "AWS Cognito",
+      "AWS KMS",
+      "Amazon S3",
+      "Secrets Manager",
+      "Neon Postgres",
+      "Docker",
+      "Floci"
+    ],
+    "links": [
+      {
+        "label": "My service on GitHub",
+        "url": "https://github.com/SohailaTaher/leave-request-service"
+      }
+    ],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "The problem",
+        "content": [
+          "**A sick note is health data. It can’t sit in an open bucket.**",
+          "Leave requests carry medical certificates and personal details.",
+          "Logins need more than a password when HR data is on the line.",
+          "Credentials hardcoded in a repo are a breach waiting to happen."
+        ]
+      },
+      {
+        "heading": "My service, step by step",
+        "content": [
+          "1. **Sign in** — Cognito handles login with multi-factor authentication.",
+          "2. **Request** — Leave is checked against policy rules before it’s saved.",
+          "3. **Upload** — Medical certificates are encrypted with KMS keys and stored in S3.",
+          "4. **Secrets** — Database credentials come from Secrets Manager at runtime, never from code."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**3** — Independent microservices",
+          "**11** — AWS services across the team",
+          "**1: 1** — One database and login per service",
+          "**MFA** — On every sign-in"
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
+    "order": 7,
+    "title": "PawPal. Every pet, one app.",
+    "short_name": "PawPal",
+    "kicker": "MOBILE DEVELOPMENT · TEAM OF 2",
+    "summary": "A pet-care companion for health records, vaccination schedules, reminders, nearby vets and a lost-and-found board.",
+    "meta": {
+      "Role": "Co-developer",
+      "Platform": "React Native · Expo",
+      "Architecture": "MVVM with hooks",
+      "Data": "Supabase"
+    },
+    "accent_colour": "#F5B98A",
+    "stack": [
+      "React Native",
+      "Expo Router",
+      "NativeWind",
+      "TypeScript",
+      "Supabase",
+      "MVVM",
+      "YouTube Data API"
+    ],
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/SohailaTaher/pawpal"
+      }
+    ],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "More screens",
+        "content": []
+      },
+      {
+        "heading": "What it does",
+        "content": [
+          "**Pet profiles** — Species, breed, weight and health notes for every pet.",
+          "**Vaccinations** — Schedules with overdue and due-soon flags, so nothing slips.",
+          "**Reminders** — Recurring care tasks like feeding, meds and grooming.",
+          "**Lost & found** — Post a missing or found pet and help reunite them."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**9** — Core screens in phase one",
+          "**MVVM** — Clean split of view, logic and data",
+          "**2** — Developers, branch-per-member",
+          "**100%** — Coded in NativeWind, no Figma"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-home.png",
+      "images/02-pet-profile.png",
+      "images/03-vaccinations.png",
+      "images/04-sign-in.png",
+      "images/05-reminders.png",
+      "images/06-lost-and-found.png",
+      "images/07-lost-and-found-list.png",
+      "images/08-sign-up.png",
+      "images/09-use-case-diagram.png",
+      "images/10-mvvm-architecture.png",
+      "images/11-data-model.png"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "Gravity Flip: Inverted Realms",
+    "short_name": "Inverted Realms",
+    "kicker": "GAME DESIGN · UNITY 2D · TEAM OF 6",
+    "summary": "“Change gravity. Change perspective. Escape the impossible.” A six-level sci-fi platformer about a digital boy escaping the lab that made him.",
+    "meta": {
+      "My role": "Designed & built Level 5",
+      "Engine": "Unity 2021.3 · C#",
+      "Team": "6 developers, a level each",
+      "Genre": "Sci-fi puzzle platformer"
+    },
+    "accent_colour": "#F0ABFC",
+    "stack": [
+      "Unity 2021.3",
+      "C#",
+      "2D physics",
+      "Prefabs",
+      "Tilemaps",
+      "TextMesh Pro"
+    ],
+    "links": [
+      {
+        "label": "Project on GitHub",
+        "url": "https://github.com/SohailaTaher/inverted-realms"
+      }
+    ],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "The story",
+        "content": [
+          "[PLAYABLE] **Zero** — A digital consciousness rebuilt from the broken neural data of the Architect’s son.",
+          "[GUIDE] **Nova** — An AI built from the brain pattern of the Architect’s wife, now Zero’s protector.",
+          "[VILLAIN] **The Architect** — Bends gravity across whole areas to keep his creation inside the Inverted Realm."
+        ]
+      },
+      {
+        "heading": "Powers",
+        "content": [
+          "**Two powers. Endless angles.**",
+          "**Gravity Shift** — Flip gravity on Zero to walk the ceiling and dodge hazards.",
+          "**Phase Step** — Pass through broken walls and certain energy barriers."
+        ]
+      },
+      {
+        "heading": "The world",
+        "content": [
+          "Image caption: A boss arena from our game design document.",
+          "Image caption: Floating platforms over a digital city.",
+          "Image caption: A crumbling, inverted city."
+        ]
+      },
+      {
+        "heading": "Behind the scenes",
+        "content": [
+          "Image caption: Inventory and stats UI from the design document.",
+          "**6** — Levels",
+          "**6** — Developers",
+          "**2** — Core powers",
+          "**L5** — My level"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-level-concept-fire.png",
+      "images/02-level-concept-neon-core.jpg",
+      "images/03-boss-arena.jpg",
+      "images/04-floating-platforms.jpg",
+      "images/05-inverted-city.jpg",
+      "images/06-inventory-ui.jpg",
+      "images/07-tileset.jpg",
+      "images/08-digital-sky.jpg"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "Scheduling a tournament with evolution.",
+    "short_name": "Evolving a tournament",
+    "kicker": "LOGIC & AI · TEAM PROJECT",
+    "summary": "We compared ten optimisation methods, then built a genetic algorithm that schedules a sports tournament around venues, rest days and balanced matchups.",
+    "meta": {
+      "My part": "Study: simulated annealing, ILP, overview",
+      "Stack": "Python · Tkinter",
+      "Team": "5 students",
+      "Year": "2025"
+    },
+    "accent_colour": "#BEF264",
+    "stack": [
+      "Python",
+      "Genetic algorithms",
+      "Greedy baseline",
+      "Tkinter",
+      "Matplotlib"
+    ],
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/SohailaTaher/tournament-scheduling-ga"
+      }
+    ],
+    "no_link_note": null,
+    "sections": [
+      {
+        "heading": "The problem",
+        "content": [
+          "**Every team, every venue, every rest day. By hand.**",
+          "Manual scheduling is slow and easy to get wrong.",
+          "The number of possible schedules explodes as the tournament grows.",
+          "Optimisation algorithms can search that space for a fair, valid fixture list."
+        ]
+      },
+      {
+        "heading": "How the GA works",
+        "content": [
+          "1. **Encode** — Each schedule becomes a chromosome of matches, slots and venues.",
+          "2. **Score** — Penalties for venue clashes, short rest and unbalanced fixtures.",
+          "3. **Evolve** — Select the fittest, cross them over and mutate.",
+          "4. **Compare** — Benchmark against a greedy baseline in the GUI."
+        ]
+      },
+      {
+        "heading": "By the numbers",
+        "content": [
+          "**10** — Algorithms reviewed in the study",
+          "**4** — GA settings tested",
+          "**<25** — Generations for every setting to reach best fitness 0",
+          "**5** — People on the team"
+        ]
+      }
+    ],
+    "images": [
+      "images/01-ga-fitness-chart.png"
+    ]
+  }
+]

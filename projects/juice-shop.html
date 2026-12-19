@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Breaking OWASP Juice Shop. 45 / 45. | Sohaila Taher</title>
+<meta name="description" content="A full web-application penetration test, run like a real engagement: rules of engagement, discovery, exploitation and a professional report.">
+<meta name="author" content="Sohaila Taher Shaker">
+<meta name="theme-color" content="#0A0F1C">
+<link rel="canonical" href="https://sohailataher.github.io/projects/juice-shop.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Breaking OWASP Juice Shop. 45 / 45. | Sohaila Taher">
+<meta property="og:description" content="A full web-application penetration test, run like a real engagement: rules of engagement, discovery, exploitation and a professional report.">
+<meta property="og:url" content="https://sohailataher.github.io/projects/juice-shop.html">
+<meta property="og:image" content="https://sohailataher.github.io/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0F1C}
+h1,h2,h3{line-height:1.08}
+a{color:#FDBA74;text-decoration:none;transition:opacity .2s}a:hover{opacity:.75}
+.shot{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}.shot:hover{transform:translateY(-6px) scale(1.01)}
+.tilt{transform:perspective(1600px) rotateX(9deg);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.tilt:hover{transform:perspective(1600px) rotateX(0)}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.r1{animation:up .9s .05s both}.r2{animation:up .9s .2s both}.r3{animation:up .9s .35s both}.r4{animation:up 1s .5s both}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}.pulse{animation:pulse 4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}.bob{animation:bob 6s ease-in-out infinite}
+@keyframes flow{to{background-position:40px 0}}.flow{background-image:repeating-linear-gradient(90deg,#FDBA74 0 10px,transparent 10px 20px);animation:flow 1.2s linear infinite}
+.next:hover .arrow{transform:translateX(10px)}.arrow{transition:transform .3s;display:inline-block}
+.step:hover{border-color:#FDBA74!important}
+@media (max-width:640px){.side{display:none}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div style="background: #0A0F1C; color: #E6EAF2; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6; position: relative; overflow: hidden">
+<div class="pulse" aria-hidden="true" style="position: absolute; top: -300px; left: 50%; margin-left: -520px; width: 1040px; height: 900px; border-radius: 50%; background: radial-gradient(closest-side, rgba(253,186,116,0.14), transparent); pointer-events: none"></div>
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(10,15,28,0.75); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(148,163,184,0.10)">
+<nav style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 14px">
+<a href="../index.html" style="color: #C9D2E0">← All projects</a>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94A3B8">CASE STUDY 03 / 09</span>
+<a href="hospital-lan.html" style="color: #C9D2E0">Next: Secure Hospital LAN →</a>
+</nav>
+</header>
+<main style="max-width: 1240px; margin: 0 auto; padding: 0 32px 120px; position: relative">
+<section style="padding: 110px 0 0; position: relative">
+<div aria-hidden="true" style="position: absolute; right: -10px; top: 40px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(160px, 22vw, 300px); line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(148,163,184,0.14); pointer-events: none">03</div>
+<p class="r1" style="position: relative; margin: 0 0 26px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .1em; color: #FDBA74">ETHICAL HACKING · PENETRATION TEST</p>
+<h1 class="r2" style="position: relative; margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(52px, 8.4vw, 120px); letter-spacing: -0.04em; line-height: .98; max-width: 1050px">Breaking OWASP Juice Shop. <span style="color: #FDBA74">45 / 45.</span></h1>
+<p class="r3" style="position: relative; margin: 30px 0 0; max-width: 720px; font-size: clamp(18px, 1.7vw, 22px); color: #A8B3C7; line-height: 1.5">A full web-application penetration test, run like a real engagement: rules of engagement, discovery, exploitation and a professional report.</p>
+<div class="r3" style="position: relative; display: flex; flex-wrap: wrap; column-gap: 32px; margin-top: 52px"><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">ROLE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Solo tester</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">TIMELINE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Mar – Apr 2026</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">METHOD</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">NIST SP 800-115 · OWASP Testing Guide</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">LAB</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Kali Linux · Burp Suite · VirtualBox</div></div></div>
+<div class="r4" style="position: relative; margin-top: 72px"><div class="tilt"><div class="shot" style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(148,163,184,0.22); background: #0D1424; box-shadow: 0 40px 100px -20px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.02); ">
+<div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid rgba(148,163,184,0.14); background: #111A2E">
+<span style="width: 11px; height: 11px; border-radius: 50%; background: #F87171"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #FBBF24"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #4ADE80"></span>
+<span style="margin-left: 14px; padding: 4px 14px; border-radius: 8px; background: rgba(255,255,255,0.05); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94A3B8">192.168.1.41:3000/#/score-board</span>
+</div>
+<img src="../assets/img/juice-scoreboard.webp" alt="Juice Shop score board with solved challenges" style="display: block; width: 100%">
+</div></div></div>
+</section>
+<section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #FDBA74">01 — CRITICAL FINDINGS</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px"><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #FCA5A5">CRITICAL</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">SQL injection → admin</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Bypassed the login form and authenticated as the administrator.</p></div><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #FCA5A5">CRITICAL</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">JWT algorithm confusion</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Forged unsigned tokens that the server still trusted.</p></div><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #FCA5A5">CRITICAL</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">Mass assignment</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Any registered user could make themselves an admin.</p></div><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #FCA5A5">CRITICAL</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">Weak JWT secret</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">The signing secret fell to brute force in seconds.</p></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #FDBA74">02 — IN THE LAB</p><div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center"><div style="flex: 1 1 420px; min-width: 0"><figure style="margin: 0"><div class="shot" style="border-radius: 16px; overflow: hidden; border: 1px solid rgba(148,163,184,0.22); background: #0D1424; box-shadow: 0 40px 100px -20px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.02); ">
+<div style="display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid rgba(148,163,184,0.14); background: #111A2E">
+<span style="width: 11px; height: 11px; border-radius: 50%; background: #F87171"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #FBBF24"></span><span style="width: 11px; height: 11px; border-radius: 50%; background: #4ADE80"></span>
+<span style="margin-left: 14px; padding: 4px 14px; border-radius: 8px; background: rgba(255,255,255,0.05); font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94A3B8">Burp Suite — Intruder</span>
+</div>
+<img src="../assets/img/juice-intruder.webp" alt="Burp Intruder attack against the login endpoint" style="display: block; width: 100%">
+</div><p style="margin: 14px 4px 0; font-size: 14px; color: #94A3B8">Burp Intruder against <code style="font-family: 'JetBrains Mono', monospace">/rest/user/login</code>: one request in 175 returns 200.</p></figure></div><div style="flex: 1 1 420px; min-width: 0"><div><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(34px, 4.4vw, 60px); letter-spacing: -0.025em; max-width: 900px">Every break is proven, not claimed.</h2><p style="margin: 24px 0 0; font-size: 17px; color: #A8B3C7">Each finding in the report carries its evidence, a CVSS-based severity, and a fix. Failed attempts are logged too, so the report also shows what the app got right.</p></div></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #FDBA74">03 — METHOD</p><div style="position: relative">
+<div class="flow" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 42px; height: 2px; opacity: .5"></div>
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px"><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #FDBA74; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FDBA74">01</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Planning</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Goals agreed and rules of engagement signed before any testing.</p></div><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #FDBA74; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FDBA74">02</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Discovery</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Scanning and enumeration to map the attack surface.</p></div><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #FDBA74; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FDBA74">03</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Attack</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Confirm each weakness by exploiting it, then pivot on new access.</p></div><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #FDBA74; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FDBA74">04</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Reporting</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Findings, failed attempts, strengths and weaknesses, rated by severity.</p></div></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #FDBA74">04 — BY THE NUMBERS</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; background: rgba(148,163,184,0.14); border: 1px solid rgba(148,163,184,0.14); border-radius: 24px; overflow: hidden"><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #FDBA74; line-height: 1">45/45</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Mandatory challenges solved</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #FDBA74; line-height: 1">1★–6★</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Full difficulty range</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #FDBA74; line-height: 1">Top 10</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Every major OWASP 2021 category hit</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #FDBA74; line-height: 1">4</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Critical findings headlined</div></div></div></section>
+<section style="padding: 140px 0 0">
+<p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #FDBA74">05 — BUILT WITH</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Kali Linux</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Burp Suite</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Burp Intruder</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">JWT tooling</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">SQL injection</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">OWASP Top 10 (2021)</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">CVSS</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 40px"><span style="font-size: 15px; color: #94A3B8">The full report is available on request.</span></div>
+</section>
+<a class="next" href="hospital-lan.html" style="display: block; margin-top: 140px; padding: 56px 52px; border-radius: 32px; border: 1px solid rgba(148,163,184,0.18); background: rgba(255,255,255,0.03); color: #E6EAF2">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .1em; color: #7DD3FC">NEXT CASE STUDY</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: baseline; justify-content: space-between; margin-top: 16px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 68px); letter-spacing: -0.03em">Secure Hospital LAN</span>
+<span class="arrow" style="font-size: 48px; color: #7DD3FC">→</span>
+</div>
+</a>
+</main>
+</div>
+</body>
+</html>

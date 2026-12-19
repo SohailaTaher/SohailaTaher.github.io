@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Flip: Inverted Realms | Sohaila Taher</title>
+<meta name="description" content="“Change gravity. Change perspective. Escape the impossible.” A six-level sci-fi platformer about a digital boy escaping the lab that made him.">
+<meta name="author" content="Sohaila Taher Shaker">
+<meta name="theme-color" content="#0A0F1C">
+<link rel="canonical" href="https://sohailataher.github.io/projects/inverted-realms.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gravity Flip: Inverted Realms | Sohaila Taher">
+<meta property="og:description" content="“Change gravity. Change perspective. Escape the impossible.” A six-level sci-fi platformer about a digital boy escaping the lab that made him.">
+<meta property="og:url" content="https://sohailataher.github.io/projects/inverted-realms.html">
+<meta property="og:image" content="https://sohailataher.github.io/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0F1C}
+h1,h2,h3{line-height:1.08}
+a{color:#F0ABFC;text-decoration:none;transition:opacity .2s}a:hover{opacity:.75}
+.shot{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}.shot:hover{transform:translateY(-6px) scale(1.01)}
+.tilt{transform:perspective(1600px) rotateX(9deg);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.tilt:hover{transform:perspective(1600px) rotateX(0)}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.r1{animation:up .9s .05s both}.r2{animation:up .9s .2s both}.r3{animation:up .9s .35s both}.r4{animation:up 1s .5s both}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}.pulse{animation:pulse 4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}.bob{animation:bob 6s ease-in-out infinite}
+@keyframes flow{to{background-position:40px 0}}.flow{background-image:repeating-linear-gradient(90deg,#F0ABFC 0 10px,transparent 10px 20px);animation:flow 1.2s linear infinite}
+.next:hover .arrow{transform:translateX(10px)}.arrow{transition:transform .3s;display:inline-block}
+.step:hover{border-color:#F0ABFC!important}
+@media (max-width:640px){.side{display:none}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div style="background: #0A0F1C; color: #E6EAF2; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6; position: relative; overflow: hidden">
+<div class="pulse" aria-hidden="true" style="position: absolute; top: -300px; left: 50%; margin-left: -520px; width: 1040px; height: 900px; border-radius: 50%; background: radial-gradient(closest-side, rgba(240,171,252,0.16), transparent); pointer-events: none"></div>
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(10,15,28,0.75); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(148,163,184,0.10)">
+<nav style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 14px">
+<a href="../index.html" style="color: #C9D2E0">← All projects</a>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94A3B8">CASE STUDY 08 / 09</span>
+<a href="scheduling-ga.html" style="color: #C9D2E0">Next: Evolving a tournament →</a>
+</nav>
+</header>
+<main style="max-width: 1240px; margin: 0 auto; padding: 0 32px 120px; position: relative">
+<section style="padding: 110px 0 0; position: relative">
+<div aria-hidden="true" style="position: absolute; right: -10px; top: 40px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(160px, 22vw, 300px); line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(148,163,184,0.14); pointer-events: none">08</div>
+<p class="r1" style="position: relative; margin: 0 0 26px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .1em; color: #F0ABFC">GAME DESIGN · UNITY 2D · TEAM OF 6</p>
+<h1 class="r2" style="position: relative; margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(52px, 8.4vw, 120px); letter-spacing: -0.04em; line-height: .98; max-width: 1050px">Gravity Flip: <span style="color: #F0ABFC">Inverted Realms</span></h1>
+<p class="r3" style="position: relative; margin: 30px 0 0; max-width: 720px; font-size: clamp(18px, 1.7vw, 22px); color: #A8B3C7; line-height: 1.5">“Change gravity. Change perspective. Escape the impossible.” A six-level sci-fi platformer about a digital boy escaping the lab that made him.</p>
+<div class="r3" style="position: relative; display: flex; flex-wrap: wrap; column-gap: 32px; margin-top: 52px"><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">MY ROLE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Designed &amp; built Level 5</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">ENGINE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Unity 2021.3 · C#</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">TEAM</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">6 developers, a level each</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">GENRE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Sci-fi puzzle platformer</div></div></div>
+<div class="r4" style="position: relative; margin-top: 72px"><div class="shot" style="position: relative; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 60px 120px -30px rgba(0,0,0,0.8)"><img src="../assets/img/game-level.webp" alt="A fiery level from the game" style="display: block; width: 100%"></div></div>
+</section>
+<section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #F0ABFC">01 — THE STORY</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px"><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #F0ABFC">PLAYABLE</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">Zero</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">A digital consciousness rebuilt from the broken neural data of the Architect’s son.</p></div><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #F0ABFC">GUIDE</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">Nova</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">An AI built from the brain pattern of the Architect’s wife, now Zero’s protector.</p></div><div class="step" style="padding: 30px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: rgba(255,255,255,0.03); transition: border-color .3s">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.06); color: #F0ABFC">VILLAIN</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">The Architect</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Bends gravity across whole areas to keep his creation inside the Inverted Realm.</p></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #F0ABFC">02 — POWERS</p><div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center"><div style="flex: 1 1 420px; min-width: 0"><div class="shot" style="border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); aspect-ratio: 1 / 1; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.8)"><img src="../assets/img/game-image30.webp" alt="Neon level art with a glowing core" style="display: block; width: 100%; height: 100%; object-fit: cover"></div></div><div style="flex: 1 1 420px; min-width: 0"><div><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(34px, 4.4vw, 60px); letter-spacing: -0.025em; max-width: 900px">Two powers. Endless angles.</h2><div style="margin-top: 28px"><div style="padding: 22px 0; border-top: 1px solid rgba(148,163,184,0.14)"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #F0ABFC">Gravity Shift</div><div style="margin-top: 6px; font-size: 16px; color: #A8B3C7">Flip gravity on Zero to walk the ceiling and dodge hazards.</div></div><div style="padding: 22px 0; border-top: 1px solid rgba(148,163,184,0.14)"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #F0ABFC">Phase Step</div><div style="margin-top: 6px; font-size: 16px; color: #A8B3C7">Pass through broken walls and certain energy barriers.</div></div></div></div></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #F0ABFC">03 — THE WORLD</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px"><figure style="margin: 0"><div class="shot" style="border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); aspect-ratio: 1 / 1; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.8)"><img src="../assets/img/game-image39.webp" alt="Boss arena" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><p style="margin: 14px 4px 0; font-size: 14px; color: #94A3B8">A boss arena from our game design document.</p></figure><figure style="margin: 0"><div class="shot" style="border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); aspect-ratio: 1 / 1; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.8)"><img src="../assets/img/game-image33.webp" alt="Floating platform level" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><p style="margin: 14px 4px 0; font-size: 14px; color: #94A3B8">Floating platforms over a digital city.</p></figure><figure style="margin: 0"><div class="shot" style="border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); aspect-ratio: 1 / 1; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.8)"><img src="../assets/img/game-image23.webp" alt="Crumbling city" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><p style="margin: 14px 4px 0; font-size: 14px; color: #94A3B8">A crumbling, inverted city.</p></figure></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #F0ABFC">04 — BEHIND THE SCENES</p><div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center"><div style="flex: 1 1 420px; min-width: 0"><figure style="margin: 0"><div class="shot" style="border-radius: 20px; overflow: hidden; border: 1px solid rgba(255,255,255,0.08); aspect-ratio: 1184 / 864; box-shadow: 0 40px 80px -30px rgba(0,0,0,0.8)"><img src="../assets/img/game-image22.webp" alt="Inventory and stats screen for Zero" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><p style="margin: 14px 4px 0; font-size: 14px; color: #94A3B8">Inventory and stats UI from the design document.</p></figure></div><div style="flex: 1 1 420px; min-width: 0"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; background: rgba(148,163,184,0.14); border: 1px solid rgba(148,163,184,0.14); border-radius: 24px; overflow: hidden"><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #F0ABFC; line-height: 1">6</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Levels</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #F0ABFC; line-height: 1">6</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Developers</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #F0ABFC; line-height: 1">2</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Core powers</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #F0ABFC; line-height: 1">L5</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">My level</div></div></div></div></div></section>
+<section style="padding: 140px 0 0">
+<p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #F0ABFC">05 — BUILT WITH</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Unity 2021.3</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">C#</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">2D physics</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Prefabs</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Tilemaps</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">TextMesh Pro</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 40px"><a class="next" href="https://github.com/SohailaTaher/inverted-realms" style="padding: 14px 24px; border-radius: 12px; background: #F0ABFC; color: #0A0F1C; font-weight: 600">Project on GitHub <span class="arrow">↗</span></a></div>
+</section>
+<a class="next" href="scheduling-ga.html" style="display: block; margin-top: 140px; padding: 56px 52px; border-radius: 32px; border: 1px solid rgba(148,163,184,0.18); background: rgba(255,255,255,0.03); color: #E6EAF2">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .1em; color: #BEF264">NEXT CASE STUDY</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: baseline; justify-content: space-between; margin-top: 16px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 68px); letter-spacing: -0.03em">Evolving a tournament</span>
+<span class="arrow" style="font-size: 48px; color: #BEF264">→</span>
+</div>
+</a>
+</main>
+</div>
+</body>
+</html>

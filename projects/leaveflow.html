@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeaveFlow: HR requests, locked down. | Sohaila Taher</title>
+<meta name="description" content="A leave-request platform on AWS, split into three microservices. I owned the one that handles identity, medical certificates and secrets.">
+<meta name="author" content="Sohaila Taher Shaker">
+<meta name="theme-color" content="#0A0F1C">
+<link rel="canonical" href="https://sohailataher.github.io/projects/leaveflow.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LeaveFlow: HR requests, locked down. | Sohaila Taher">
+<meta property="og:description" content="A leave-request platform on AWS, split into three microservices. I owned the one that handles identity, medical certificates and secrets.">
+<meta property="og:url" content="https://sohailataher.github.io/projects/leaveflow.html">
+<meta property="og:image" content="https://sohailataher.github.io/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0F1C}
+h1,h2,h3{line-height:1.08}
+a{color:#86EFAC;text-decoration:none;transition:opacity .2s}a:hover{opacity:.75}
+.shot{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}.shot:hover{transform:translateY(-6px) scale(1.01)}
+.tilt{transform:perspective(1600px) rotateX(9deg);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.tilt:hover{transform:perspective(1600px) rotateX(0)}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.r1{animation:up .9s .05s both}.r2{animation:up .9s .2s both}.r3{animation:up .9s .35s both}.r4{animation:up 1s .5s both}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}.pulse{animation:pulse 4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}.bob{animation:bob 6s ease-in-out infinite}
+@keyframes flow{to{background-position:40px 0}}.flow{background-image:repeating-linear-gradient(90deg,#86EFAC 0 10px,transparent 10px 20px);animation:flow 1.2s linear infinite}
+.next:hover .arrow{transform:translateX(10px)}.arrow{transition:transform .3s;display:inline-block}
+.step:hover{border-color:#86EFAC!important}
+@media (max-width:640px){.side{display:none}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div style="background: #0A0F1C; color: #E6EAF2; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6; position: relative; overflow: hidden">
+<div class="pulse" aria-hidden="true" style="position: absolute; top: -300px; left: 50%; margin-left: -520px; width: 1040px; height: 900px; border-radius: 50%; background: radial-gradient(closest-side, rgba(134,239,172,0.12), transparent); pointer-events: none"></div>
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(10,15,28,0.75); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(148,163,184,0.10)">
+<nav style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; font-size: 14px">
+<a href="../index.html" style="color: #C9D2E0">← All projects</a>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94A3B8">CASE STUDY 06 / 09</span>
+<a href="pawpal.html" style="color: #C9D2E0">Next: PawPal →</a>
+</nav>
+</header>
+<main style="max-width: 1240px; margin: 0 auto; padding: 0 32px 120px; position: relative">
+<section style="padding: 110px 0 0; position: relative">
+<div aria-hidden="true" style="position: absolute; right: -10px; top: 40px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(160px, 22vw, 300px); line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(148,163,184,0.14); pointer-events: none">06</div>
+<p class="r1" style="position: relative; margin: 0 0 26px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .1em; color: #86EFAC">CLOUD SECURITY · TEAM OF 3</p>
+<h1 class="r2" style="position: relative; margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(52px, 8.4vw, 120px); letter-spacing: -0.04em; line-height: .98; max-width: 1050px">LeaveFlow: <span style="color: #86EFAC">HR requests, locked down.</span></h1>
+<p class="r3" style="position: relative; margin: 30px 0 0; max-width: 720px; font-size: clamp(18px, 1.7vw, 22px); color: #A8B3C7; line-height: 1.5">A leave-request platform on AWS, split into three microservices. I owned the one that handles identity, medical certificates and secrets.</p>
+<div class="r3" style="position: relative; display: flex; flex-wrap: wrap; column-gap: 32px; margin-top: 52px"><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">MY SERVICE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Leave Request &amp; Policy</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">TEAM</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">3 engineers, 1 service each</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">DEPLOY</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Floci AWS emulator · Vercel</div></div><div style="flex: 1 1 180px; padding: 18px 0; border-top: 1px solid rgba(148,163,184,0.18)"><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8">MODULE</div><div style="margin-top: 6px; font-size: 15px; color: #E6EAF2">Cloud Computing &amp; Security</div></div></div>
+<div class="r4" style="position: relative; margin-top: 72px"><div style="padding: 40px; border-radius: 28px; border: 1px solid rgba(148,163,184,0.16); background: rgba(13,20,36,0.7)">
+<div style="margin: 0 auto; max-width: 420px; padding: 18px; text-align: center; border-radius: 14px; border: 1px solid rgba(148,163,184,0.22); font-family: 'Space Grotesk', sans-serif; font-weight: 600">Web frontend <span style="font-weight: 400; color: #94A3B8">· HTML, Tailwind, JS</span></div>
+<div class="flow" aria-hidden="true" style="width: 2px; height: 36px; margin: 0 auto; background-image: repeating-linear-gradient(180deg, #86EFAC 0 8px, transparent 8px 16px)"></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div class="shot" style="flex: 1 1 260px; padding: 26px; border-radius: 20px; border: 1px solid #86EFAC; background: rgba(134,239,172,0.07)">
+<div style="display: flex; justify-content: space-between; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #86EFAC"><span>SERVICE</span><span>MINE</span></div>
+<div style="margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Leave Request &amp; Policy</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px"><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">Cognito + MFA</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">S3 + KMS</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">Secrets Manager</span></div></div>
+<div class="shot" style="flex: 1 1 260px; padding: 26px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.2); background: #0D1424">
+<div style="display: flex; justify-content: space-between; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8"><span>SERVICE</span><span>TEAMMATE</span></div>
+<div style="margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Approval Workflow</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px"><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">Step Functions</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">EventBridge</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">SNS</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">CloudWatch Alarms</span></div></div>
+<div class="shot" style="flex: 1 1 260px; padding: 26px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.2); background: #0D1424">
+<div style="display: flex; justify-content: space-between; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; color: #94A3B8"><span>SERVICE</span><span>TEAMMATE</span></div>
+<div style="margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600">Balance, Accrual &amp; Audit</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px"><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">SQS</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">Scheduler</span><span style="font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(148,163,184,0.1); color: #C9D2E0">SSM</span></div></div>
+</div>
+<div style="margin-top: 16px; padding: 16px; text-align: center; border-radius: 14px; border: 1px dashed rgba(148,163,184,0.3); font-size: 14px; color: #A8B3C7">Neon Postgres · a separate database and login for every service</div>
+</div></div>
+</section>
+<section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #86EFAC">01 — THE PROBLEM</p><div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center"><div style="flex: 1 1 420px; min-width: 0"><h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(34px, 4.4vw, 60px); letter-spacing: -0.025em; max-width: 900px">A sick note is health data. It can’t sit in an open bucket.</h2></div><div style="flex: 1 1 420px; min-width: 0"><div><div style="display: flex; gap: 16px; padding: 20px 0; border-top: 1px solid rgba(148,163,184,0.14)"><span style="color: #86EFAC; font-family: 'JetBrains Mono', monospace; font-size: 14px">→</span><span style="font-size: 17px; color: #C9D2E0">Leave requests carry medical certificates and personal details.</span></div><div style="display: flex; gap: 16px; padding: 20px 0; border-top: 1px solid rgba(148,163,184,0.14)"><span style="color: #86EFAC; font-family: 'JetBrains Mono', monospace; font-size: 14px">→</span><span style="font-size: 17px; color: #C9D2E0">Logins need more than a password when HR data is on the line.</span></div><div style="display: flex; gap: 16px; padding: 20px 0; border-top: 1px solid rgba(148,163,184,0.14)"><span style="color: #86EFAC; font-family: 'JetBrains Mono', monospace; font-size: 14px">→</span><span style="font-size: 17px; color: #C9D2E0">Credentials hardcoded in a repo are a breach waiting to happen.</span></div></div></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #86EFAC">02 — MY SERVICE, STEP BY STEP</p><div style="position: relative">
+<div class="flow" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 42px; height: 2px; opacity: .5"></div>
+<div style="position: relative; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px"><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #86EFAC; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #86EFAC">01</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Sign in</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Cognito handles login with multi-factor authentication.</p></div><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #86EFAC; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #86EFAC">02</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Request</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Leave is checked against policy rules before it’s saved.</p></div><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #86EFAC; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #86EFAC">03</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Upload</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Medical certificates are encrypted with KMS keys and stored in S3.</p></div><div class="step" style="padding: 28px; border-radius: 20px; border: 1px solid rgba(148,163,184,0.16); background: #0D1424; transition: border-color .3s">
+<span style="display: inline-block; padding: 3px 12px; border-radius: 999px; border: 1px solid #86EFAC; background: #0D1424; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #86EFAC">04</span>
+<h3 style="margin: 18px 0 10px; font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600">Secrets</h3>
+<p style="margin: 0; font-size: 15px; color: #A8B3C7; line-height: 1.6">Database credentials come from Secrets Manager at runtime, never from code.</p></div></div></div></section><section  style="padding: 140px 0 0"><p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #86EFAC">03 — BY THE NUMBERS</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1px; background: rgba(148,163,184,0.14); border: 1px solid rgba(148,163,184,0.14); border-radius: 24px; overflow: hidden"><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #86EFAC; line-height: 1">3</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">Independent microservices</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #86EFAC; line-height: 1">11</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">AWS services across the team</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #86EFAC; line-height: 1">1 : 1</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">One database and login per service</div></div><div style="padding: 36px 32px; background: #0D1424">
+<div style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 5vw, 68px); letter-spacing: -0.03em; color: #86EFAC; line-height: 1">MFA</div>
+<div style="margin-top: 14px; font-size: 15px; color: #A8B3C7">On every sign-in</div></div></div></section>
+<section style="padding: 140px 0 0">
+<p style="margin: 0 0 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .08em; color: #86EFAC">04 — BUILT WITH</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Node.js</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Express</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">AWS Cognito</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">AWS KMS</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Amazon S3</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Secrets Manager</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Neon Postgres</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Docker</span><span style="font-size: 14px; padding: 8px 14px; border-radius: 10px; border: 1px solid rgba(148,163,184,0.2); color: #C9D2E0">Floci</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 40px"><a class="next" href="https://github.com/SohailaTaher/leave-request-service" style="padding: 14px 24px; border-radius: 12px; background: #86EFAC; color: #0A0F1C; font-weight: 600">My service on GitHub <span class="arrow">↗</span></a></div>
+</section>
+<a class="next" href="pawpal.html" style="display: block; margin-top: 140px; padding: 56px 52px; border-radius: 32px; border: 1px solid rgba(148,163,184,0.18); background: rgba(255,255,255,0.03); color: #E6EAF2">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .1em; color: #F5B98A">NEXT CASE STUDY</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: baseline; justify-content: space-between; margin-top: 16px">
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(36px, 5vw, 68px); letter-spacing: -0.03em">PawPal</span>
+<span class="arrow" style="font-size: 48px; color: #F5B98A">→</span>
+</div>
+</a>
+</main>
+</div>
+</body>
+</html>

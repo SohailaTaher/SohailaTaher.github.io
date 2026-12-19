@@ -1,0 +1,163 @@
+[
+ {
+  "cat": "security",
+  "tag": "PENETRATION TEST",
+  "module": "Ethical Hacking",
+  "title": "Full penetration test of OWASP Juice Shop",
+  "page": "cs-juice-shop.dc.html",
+  "desc": "A complete web app assessment following NIST SP 800-115, solving all 45 mandatory challenges from 1★ to 6★. Key findings: SQL injection admin bypass, JWT algorithm confusion, mass-assignment privilege escalation and a brute-forceable JWT secret.",
+  "role": "individual assessment, from recon to a professional pentest report.",
+  "stack": [
+   "OWASP Top 10",
+   "JWT attacks",
+   "SQL injection",
+   "NIST SP 800-115"
+  ]
+ },
+ {
+  "cat": "security",
+  "tag": "OFFENSIVE + PRIVACY",
+  "module": "Data Privacy",
+  "title": "From vulnerability to data exposure on OWASP Juice Shop",
+  "desc": "A privacy threat model drives which vulnerabilities we attack, then we measure how much personal data leaks before and after each fix.",
+  "role": "owned the Broken Access Control / IDOR chain: exploit, measure exposed personal data, remediate.",
+  "stack": [
+   "OWASP Juice Shop",
+   "Threat modelling",
+   "Node.js"
+  ]
+ },
+ {
+  "cat": "security",
+  "tag": "SECURITY ARCHITECTURE",
+  "module": "Cryptography",
+  "title": "Information security system design for BUE",
+  "desc": "A full security design for a real university of about 8,000 students, covering the learning, exam, library and finance systems its daily life runs on.",
+  "role": "individual project, from organisational context to controls.",
+  "stack": [
+   "Security architecture",
+   "Cryptography",
+   "Risk analysis"
+  ]
+ },
+ {
+  "cat": "networks",
+  "tag": "NETWORK DESIGN",
+  "module": "LAN/WAN",
+  "title": "Secure hospital LAN with VLAN segmentation",
+  "page": "cs-hospital-lan.dc.html",
+  "desc": "A three-tier core/distribution/access network that isolates hospital departments into VLANs, with inter-VLAN routing, DHCP, wired and wireless access and ACL-enforced policy.",
+  "role": "individual project, designed, configured and tested end to end.",
+  "stack": [
+   "Cisco Packet Tracer",
+   "VLANs",
+   "ACLs",
+   "DHCP"
+  ]
+ },
+ {
+  "cat": "networks",
+  "tag": "AI × NETWORKING",
+  "module": "Wireless Networks",
+  "title": "AI-based routing in wireless ad hoc networks",
+  "page": "cs-manet.dc.html",
+  "link": "https://github.com/SohailaTaher/manet-drl-routing",
+  "desc": "Compared two deep-reinforcement-learning routing approaches for MANETs, single-agent PER-D3QN and multi-agent DeepCQ+, and simulated both in Python from 10 to 30 nodes.",
+  "role": "individual project; DeepCQ+ kept roughly double the delivery ratio of PER-D3QN at 30 nodes.",
+  "stack": [
+   "Python",
+   "Deep RL",
+   "MANETs"
+  ]
+ },
+ {
+  "cat": "cloud",
+  "tag": "CLOUD SECURITY",
+  "module": "Cloud Computing",
+  "title": "LeaveFlow — secure HR leave requests on AWS",
+  "page": "cs-leaveflow.dc.html",
+  "link": "https://github.com/SohailaTaher/leave-request-service",
+  "desc": "A microservice HR app where employees request leave and managers approve, split into three independently deployed backend services.",
+  "role": "built the Leave Request & Policy service with Cognito login and MFA, KMS-encrypted S3 for medical certificates and Secrets Manager.",
+  "stack": [
+   "AWS Cognito",
+   "S3 + KMS",
+   "Secrets Manager",
+   "Express",
+   "Postgres"
+  ]
+ },
+ {
+  "cat": "apps",
+  "tag": "MOBILE",
+  "module": "Mobile Development",
+  "title": "PawPal — pet-care companion app",
+  "page": "cs-pawpal.dc.html",
+  "link": "https://github.com/SohailaTaher/pawpal",
+  "desc": "Health records, reminders and appointments, nearby services, shopping and lost-and-found for pet owners, built on an MVVM architecture.",
+  "role": "co-built the app in a two-person team, from analysis and architecture to coded screens.",
+  "stack": [
+   "React Native",
+   "Expo Router",
+   "NativeWind",
+   "TypeScript",
+   "Supabase"
+  ]
+ },
+ {
+  "cat": "apps",
+  "tag": "GAME · UNITY 2D",
+  "module": "Game Design",
+  "title": "Gravity Flip: Inverted Realms",
+  "page": "cs-inverted-realms.dc.html",
+  "link": "https://github.com/SohailaTaher/inverted-realms",
+  "desc": "A six-level sci-fi platformer where Zero, a digital consciousness, escapes a collapsing lab by flipping gravity and phasing through broken walls, guided by the AI companion Nova.",
+  "role": "designed and built Level 5 (layout, prefabs, enemies and level scripts) in a six-person team.",
+  "stack": [
+   "Unity",
+   "C#",
+   "2D physics",
+   "Game design"
+  ]
+ },
+ {
+  "cat": "other",
+  "tag": "SIMULATION",
+  "module": "Modelling & Simulation",
+  "title": "Clinic queue and store inventory simulations",
+  "desc": "Two discrete-event simulations, a medical clinic queue and an appliance store inventory, each modelled twice: in Excel formulas and in Java.",
+  "role": "individual project, modelled, coded and analysed end to end.",
+  "stack": [
+   "Java",
+   "Excel",
+   "Monte Carlo"
+  ]
+ },
+ {
+  "cat": "other",
+  "tag": "AI · OPTIMISATION",
+  "module": "Logic & AI",
+  "title": "Sports tournament scheduling with genetic algorithms",
+  "page": "cs-scheduling-ga.dc.html",
+  "link": "https://github.com/SohailaTaher/tournament-scheduling-ga",
+  "desc": "A comparative study of ten optimisation methods for tournament scheduling, followed by a working Python scheduler built on a genetic algorithm, with baselines and a GUI.",
+  "role": "wrote the simulated annealing, ILP and approach-overview sections in a five-person team.",
+  "stack": [
+   "Python",
+   "Genetic algorithms",
+   "Optimisation"
+  ]
+ },
+ {
+  "cat": "other",
+  "tag": "VENTURE",
+  "module": "Entrepreneurship",
+  "title": "PetCare Hub — business plan",
+  "desc": "A full business and financial plan for a pet-care services venture, written as a team of founders would pitch it.",
+  "role": "wrote my assigned sections of the plan within Group 10.",
+  "stack": [
+   "Market analysis",
+   "Financial plan"
+  ]
+ }
+]
